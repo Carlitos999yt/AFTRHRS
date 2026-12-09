@@ -1,6 +1,6 @@
 {
-  "version": "1.0.12",
-  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.12/AFTRHRS.exe",
-  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.12/AFTRHRS_UNICO_EXE.zip",
-  "notes": "AFTRHRS v1.0.12: Alertas iluminadas por coincidencia exacta de IP oculta, aviso en consola y bloqueo previo a Studio."
+  "version": "1.0.13",
+  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.13/AFTRHRS.exe",
+  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.13/AFTRHRS_UNICO_EXE.zip",
+  "notes": "AFTRHRS v1.0.13: Mascara IP 38.25.53.XX ocultando solo el ultimo octeto."
 }
