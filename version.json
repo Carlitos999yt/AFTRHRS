@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.10/AFTRHRS.exe",
-  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.10/AFTRHRS_UNICO_EXE.zip",
-  "notes": "AFTRHRS v1.0.10: Fix Error 279 / 0 pkts al unirse y baneo estricto por IP real + HWID."
+  "version": "1.0.11",
+  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.11/AFTRHRS.exe",
+  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.11/AFTRHRS_UNICO_EXE.zip",
+  "notes": "AFTRHRS v1.0.11: Moderacion responsive, IP oculta con XX y baneo exclusivo por ID de computadora."
 }
