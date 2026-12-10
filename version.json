@@ -1,6 +1,6 @@
 {
-  "version": "1.0.19",
-  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.19/AFTRHRS.exe",
-  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.19/AFTRHRS_UNICO_EXE.zip",
-  "notes": "AFTRHRS v1.0.19: Marco sólido sin bordes invisibles, arrastre y maximizado [□] fluidos y minimizado confiable del Servidor."
+  "version": "1.0.20",
+  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.20/AFTRHRS.exe",
+  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.20/AFTRHRS_UNICO_EXE.zip",
+  "notes": "AFTRHRS v1.0.20: Cero parpadeos ni UI de Roblox Studio al mover o estirar, un solo borde nativo de Windows y botón [□] brillante y funcional."
 }
