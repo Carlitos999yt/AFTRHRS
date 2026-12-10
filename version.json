@@ -1,6 +1,6 @@
 {
-  "version": "1.0.20",
-  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.20/AFTRHRS.exe",
-  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.20/AFTRHRS_UNICO_EXE.zip",
-  "notes": "AFTRHRS v1.0.20: Cero parpadeos ni UI de Roblox Studio al mover o estirar, un solo borde nativo de Windows y botón [□] brillante y funcional."
+  "version": "1.0.21",
+  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.21/AFTRHRS.exe",
+  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.21/AFTRHRS_UNICO_EXE.zip",
+  "notes": "AFTRHRS v1.0.21: Estiramiento libre sin dobles bordes (#202020 unificado), juego visible al arrastrar y bloqueo total del borde derecho de Studio en ventana y F11."
 }
