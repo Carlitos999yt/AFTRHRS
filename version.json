@@ -1,6 +1,6 @@
 {
-  "version": "1.0.14",
-  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.14/AFTRHRS.exe",
-  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.14/AFTRHRS_UNICO_EXE.zip",
-  "notes": "AFTRHRS v1.0.14: Modo ventana fluido sin tildes, re-enganche tras auto-update de Studio y watchdog ligero de Discord."
+  "version": "1.0.15",
+  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.15/AFTRHRS.exe",
+  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.15/AFTRHRS_UNICO_EXE.zip",
+  "notes": "AFTRHRS v1.0.15: Fix pantalla blanca de login de Studio, auto-reconexion tras login y optimizacion de disco."
 }
