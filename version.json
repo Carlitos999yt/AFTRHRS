@@ -1,6 +1,6 @@
 {
-  "version": "1.0.17",
-  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.17/AFTRHRS.exe",
-  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.17/AFTRHRS_UNICO_EXE.zip",
-  "notes": "AFTRHRS v1.0.17: Validacion de integridad de Roblox Studio (evita carpetas corruptas/incompletas) + fix login y recorte estricto."
+  "version": "1.0.18",
+  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.18/AFTRHRS.exe",
+  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.18/AFTRHRS_UNICO_EXE.zip",
+  "notes": "AFTRHRS v1.0.18: Recuperación automática tras actualización de Studio + validación anti-corruptos + recorte estricto en Modo Ventana/F11."
 }
