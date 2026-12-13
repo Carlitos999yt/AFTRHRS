@@ -1,6 +1,6 @@
 {
-  "version": "1.0.25",
-  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.25/AFTRHRS.exe",
-  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.25/AFTRHRS_UNICO_EXE.zip",
-  "notes": "AFTRHRS v1.0.25: DNS protegido por DoH (1.1.1.1 / 8.8.8.8) contra bloqueos ISP en localto/playit, fix definitivo del bucle infinito al actualizar y eliminación del icono duplicado Place1 - Roblox Studio en la barra de tareas."
+  "version": "1.0.26",
+  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.26/AFTRHRS.exe",
+  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.26/AFTRHRS_UNICO_EXE.zip",
+  "notes": "AFTRHRS v1.0.26: Fix definitivo de metadatos de versión interna (InformationalVersion) para eliminar el bucle de 'Actualización Disponible' tras actualizar."
 }
