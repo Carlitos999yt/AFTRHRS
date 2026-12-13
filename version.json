@@ -1,6 +1,6 @@
 {
-  "version": "1.0.23",
-  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.23/AFTRHRS.exe",
-  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.23/AFTRHRS_UNICO_EXE.zip",
-  "notes": "AFTRHRS v1.0.23: Fix entrada del Hoster (mapas pesados, CreateProcess fallback, auto-reintento Error 279), fix invitados atascados (UDP comprimido MTU-safe + ACK), doble mensaje Host + Player Count (Hombres/Mujeres), anti doble clic, número de Player en #players y alertas 100% visuales en Moderación sin beep de Windows."
+  "version": "1.0.24",
+  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.24/AFTRHRS.exe",
+  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.24/AFTRHRS_UNICO_EXE.zip",
+  "notes": "AFTRHRS v1.0.24: #HOST-INFO ya nunca se borra, contador de Discord oculto temporalmente, y fix definitivo de Error 279 / carga infinita (puerto UDP exclusivo sin colisiones con :55555, perfil UDP ultra-compacto <480B para Playit/localto y compatibilidad cross-version)."
 }
