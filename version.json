@@ -1,6 +1,6 @@
 {
-  "version": "1.0.24",
-  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.24/AFTRHRS.exe",
-  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.24/AFTRHRS_UNICO_EXE.zip",
-  "notes": "AFTRHRS v1.0.24: #HOST-INFO ya nunca se borra, contador de Discord oculto temporalmente, y fix definitivo de Error 279 / carga infinita (puerto UDP exclusivo sin colisiones con :55555, perfil UDP ultra-compacto <480B para Playit/localto y compatibilidad cross-version)."
+  "version": "1.0.25",
+  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.25/AFTRHRS.exe",
+  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.25/AFTRHRS_UNICO_EXE.zip",
+  "notes": "AFTRHRS v1.0.25: DNS protegido por DoH (1.1.1.1 / 8.8.8.8) contra bloqueos ISP en localto/playit, fix definitivo del bucle infinito al actualizar y eliminación del icono duplicado Place1 - Roblox Studio en la barra de tareas."
 }
