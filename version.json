@@ -1,6 +1,6 @@
 {
-  "version": "1.0.26",
-  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.26/AFTRHRS.exe",
-  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.26/AFTRHRS_UNICO_EXE.zip",
-  "notes": "AFTRHRS v1.0.26: Fix definitivo de metadatos de versión interna (InformationalVersion) para eliminar el bucle de 'Actualización Disponible' tras actualizar."
+  "version": "1.0.27",
+  "download_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.27/AFTRHRS.exe",
+  "zip_url": "https://github.com/Carlitos999yt/AFTRHRS/releases/download/v1.0.27/AFTRHRS_UNICO_EXE.zip",
+  "notes": "AFTRHRS v1.0.27: Escudo anti-consola y anti-comandos de 4 capas para invitados, jerarquía de roles con presencia real (incl. No molestar) y auto-sync de túneles UDP."
 }
